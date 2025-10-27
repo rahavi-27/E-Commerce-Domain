@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="com.ecom.foodorder_system.test.Food_ordering_systemTest">
+        <methods>
+          <include name="loginToApplication"/>
+          <include name="logoutFromApplication"/>
+          <include name="configAfterSuite"/>
+          <include name="configBeforeSuite"/>
+          <include name="view_order_history"/>
+          <include name="launchBrowser"/>
+          <include name="view_menu_by_restaurant"/>
+          <include name="remove_item_from_cart"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- com.ecom.foodorder_system.test.Food_ordering_systemTest -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
